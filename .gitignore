@@ -1,0 +1,9 @@
+node_modules/
+.env
+dist/
+.DS_Store
+.vs/
+.vscode/
+coverage/
+.drizzle/
+*.log
